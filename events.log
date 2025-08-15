@@ -1,0 +1,854 @@
+[I 240215 15:02:12 main:163] Capturing images for array.
+[I 240215 15:02:30 main:213] Time taken to capture and save image0.jpg: 18 seconds
+[I 240215 15:02:30 main:163] Capturing images for array.
+[I 240215 15:02:46 main:213] Time taken to capture and save image1.jpg: 15 seconds
+[I 240215 15:02:46 main:163] Capturing images for array.
+[I 240215 15:03:03 main:213] Time taken to capture and save image2.jpg: 17 seconds
+[I 240215 15:03:03 main:163] Capturing images for array.
+[I 240215 15:03:19 main:213] Time taken to capture and save image3.jpg: 15 seconds
+[I 240215 15:03:19 main:163] Capturing images for array.
+[I 240215 15:03:36 main:213] Time taken to capture and save image4.jpg: 17 seconds
+[I 240215 15:03:36 main:163] Capturing images for array.
+[I 240215 15:03:52 main:213] Time taken to capture and save image5.jpg: 15 seconds
+[I 240215 15:03:52 main:163] Capturing images for array.
+[I 240215 15:04:07 main:213] Time taken to capture and save image6.jpg: 15 seconds
+[I 240215 15:04:07 main:163] Capturing images for array.
+[I 240215 15:04:25 main:213] Time taken to capture and save image7.jpg: 17 seconds
+[I 240215 15:04:25 main:163] Capturing images for array.
+[I 240215 15:04:41 main:213] Time taken to capture and save image8.jpg: 15 seconds
+[I 240215 15:04:41 main:163] Capturing images for array.
+[I 240215 15:04:57 main:213] Time taken to capture and save image9.jpg: 16 seconds
+[I 240215 15:04:57 main:403] Getting time difference between images in array
+[I 240215 15:04:57 main:421] Time difference function: Loop number 1 started
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:421] Time difference function: Loop number 2 started
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:421] Time difference function: Loop number 3 started
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:421] Time difference function: Loop number 4 started
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:421] Time difference function: Loop number 5 started
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:421] Time difference function: Loop number 6 started
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:421] Time difference function: Loop number 7 started
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:421] Time difference function: Loop number 8 started
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:421] Time difference function: Loop number 9 started
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:337] Getting time the photos were taken
+[I 240215 15:04:57 main:503] Converting images to OpenCV objects
+[I 240215 15:04:57 main:541] Finding keypoints and descriptors for images in array
+[I 240215 15:04:57 main:553] Keypoints & descriptors function: Loop number [[222 223 225 ... 144 145 148]
+     [222 223 225 ... 141 141 143]
+     [221 223 224 ... 137 135 135]
+     ...
+     [213 213 213 ... 194 191 190]
+     [214 213 213 ... 195 193 191]
+     [214 213 213 ... 196 195 193]] started
+[I 240215 15:04:58 main:553] Keypoints & descriptors function: Loop number [[228 228 228 ... 100 102 106]
+     [228 228 228 ...  99 102 106]
+     [228 228 228 ...  99 102 106]
+     ...
+     [210 211 211 ... 233 233 233]
+     [209 209 210 ... 233 233 233]
+     [207 208 208 ... 233 233 233]] started
+[I 240215 15:04:58 main:553] Keypoints & descriptors function: Loop number [[241 241 241 ... 136 134 133]
+     [241 241 241 ... 137 135 133]
+     [241 241 241 ... 137 135 133]
+     ...
+     [227 226 226 ... 240 240 240]
+     [227 227 226 ... 240 240 240]
+     [227 227 227 ... 240 240 240]] started
+[I 240215 15:04:58 main:553] Keypoints & descriptors function: Loop number [[189 190 192 ... 205 203 202]
+     [190 192 193 ... 207 206 204]
+     [192 193 195 ... 210 209 207]
+     ...
+     [229 229 229 ... 234 232 232]
+     [227 227 228 ... 235 234 233]
+     [226 226 226 ... 236 234 234]] started
+[I 240215 15:04:58 main:553] Keypoints & descriptors function: Loop number [[159 157 153 ... 167 164 162]
+     [159 158 155 ... 168 164 162]
+     [159 159 158 ... 171 165 162]
+     ...
+     [232 232 232 ... 188 188 187]
+     [231 231 231 ... 196 197 199]
+     [230 230 230 ... 201 204 206]] started
+[I 240215 15:04:58 main:553] Keypoints & descriptors function: Loop number [[210 209 206 ... 225 226 225]
+     [210 209 206 ... 226 227 227]
+     [210 209 206 ... 227 229 230]
+     ...
+     [230 230 230 ... 114 114 114]
+     [230 230 230 ... 114 116 118]
+     [230 230 230 ... 114 119 123]] started
+[I 240215 15:04:58 main:553] Keypoints & descriptors function: Loop number [[ 96  98 100 ... 226 225 224]
+     [ 98  99 100 ... 225 225 224]
+     [101 101 101 ... 224 224 224]
+     ...
+     [239 239 239 ... 227 232 236]
+     [239 239 239 ... 224 229 233]
+     [239 239 239 ... 222 226 230]] started
+[I 240215 15:04:58 main:553] Keypoints & descriptors function: Loop number [[ 55  55  56 ... 110 110 110]
+     [ 54  54  54 ... 110 110 111]
+     [ 54  54  53 ... 110 111 111]
+     ...
+     [198 198 199 ...  64  64  64]
+     [199 199 200 ...  66  64  63]
+     [199 200 200 ...  68  65  63]] started
+[I 240215 15:04:58 main:553] Keypoints & descriptors function: Loop number [[ 66  65  64 ... 158 150 144]
+     [ 65  65  64 ... 158 151 145]
+     [ 65  64  64 ... 157 151 146]
+     ...
+     [174 174 172 ... 113 115 116]
+     [175 174 172 ... 113 115 116]
+     [175 174 172 ... 114 116 116]] started
+[I 240215 15:04:58 main:553] Keypoints & descriptors function: Loop number [[ 72  71  70 ... 197 204 205]
+     [ 69  68  68 ... 195 201 202]
+     [ 63  63  63 ... 200 206 207]
+     ...
+     [235 236 237 ... 115 117 120]
+     [231 232 233 ... 117 120 122]
+     [225 226 227 ... 118 121 124]] started
+[I 240215 15:04:59 main:605] Finding matches by brute force
+[I 240215 15:04:59 main:713] Finding matching coordinates
+[I 240215 15:04:59 main:725] Matching coordinates function: Loop number 1 started
+[I 240215 15:04:59 main:725] Matching coordinates function: Loop number 2 started
+[I 240215 15:04:59 main:725] Matching coordinates function: Loop number 3 started
+[I 240215 15:04:59 main:725] Matching coordinates function: Loop number 4 started
+[I 240215 15:04:59 main:725] Matching coordinates function: Loop number 5 started
+[I 240215 15:04:59 main:725] Matching coordinates function: Loop number 6 started
+[I 240215 15:04:59 main:725] Matching coordinates function: Loop number 7 started
+[I 240215 15:04:59 main:725] Matching coordinates function: Loop number 8 started
+[I 240215 15:04:59 main:725] Matching coordinates function: Loop number 9 started
+[I 240215 15:04:59 main:821] Calculating mean distance between coordinates
+[I 240215 15:04:59 main:831] Mean distance function: Loop number 1 started
+[I 240215 15:04:59 main:831] Mean distance function: Loop number 2 started
+[I 240215 15:04:59 main:831] Mean distance function: Loop number 3 started
+[I 240215 15:04:59 main:831] Mean distance function: Loop number 4 started
+[I 240215 15:04:59 main:831] Mean distance function: Loop number 5 started
+[I 240215 15:04:59 main:831] Mean distance function: Loop number 6 started
+[I 240215 15:04:59 main:831] Mean distance function: Loop number 7 started
+[I 240215 15:04:59 main:831] Mean distance function: Loop number 8 started
+[I 240215 15:04:59 main:831] Mean distance function: Loop number 9 started
+[I 240215 15:04:59 main:929] Calculating speed in kilometers per second
+[I 240215 15:05:19 main:163] Capturing images for array.
+[I 240215 15:05:30 main:213] Time taken to capture and save image0.jpg: 11 seconds
+[I 240215 15:05:30 main:163] Capturing images for array.
+[I 240215 15:05:46 main:213] Time taken to capture and save image1.jpg: 15 seconds
+[I 240215 15:05:46 main:163] Capturing images for array.
+[I 240215 15:06:02 main:213] Time taken to capture and save image2.jpg: 16 seconds
+[I 240215 15:06:02 main:163] Capturing images for array.
+[I 240215 15:06:16 main:213] Time taken to capture and save image3.jpg: 13 seconds
+[I 240215 15:06:16 main:163] Capturing images for array.
+[I 240215 15:06:31 main:213] Time taken to capture and save image4.jpg: 15 seconds
+[I 240215 15:06:31 main:163] Capturing images for array.
+[I 240215 15:06:47 main:213] Time taken to capture and save image5.jpg: 15 seconds
+[I 240215 15:06:47 main:163] Capturing images for array.
+[I 240215 15:07:04 main:213] Time taken to capture and save image6.jpg: 16 seconds
+[I 240215 15:07:04 main:163] Capturing images for array.
+[I 240215 15:07:20 main:213] Time taken to capture and save image7.jpg: 15 seconds
+[I 240215 15:07:20 main:163] Capturing images for array.
+[I 240215 15:07:35 main:213] Time taken to capture and save image8.jpg: 14 seconds
+[I 240215 15:07:35 main:163] Capturing images for array.
+[I 240215 15:07:52 main:213] Time taken to capture and save image9.jpg: 17 seconds
+[I 240215 15:07:52 main:403] Getting time difference between images in array
+[I 240215 15:07:52 main:421] Time difference function: Loop number 1 started
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:421] Time difference function: Loop number 2 started
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:421] Time difference function: Loop number 3 started
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:421] Time difference function: Loop number 4 started
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:421] Time difference function: Loop number 5 started
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:421] Time difference function: Loop number 6 started
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:421] Time difference function: Loop number 7 started
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:421] Time difference function: Loop number 8 started
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:421] Time difference function: Loop number 9 started
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:337] Getting time the photos were taken
+[I 240215 15:07:52 main:503] Converting images to OpenCV objects
+[I 240215 15:07:52 main:541] Finding keypoints and descriptors for images in array
+[I 240215 15:07:52 main:553] Keypoints & descriptors function: Loop number [[ 94  93  93 ... 134 134 134]
+     [ 94  94  94 ... 133 134 134]
+     [ 95  95  97 ... 132 134 135]
+     ...
+     [ 86  88  89 ... 141 139 138]
+     [ 85  87  90 ... 141 139 137]
+     [ 84  87  90 ... 141 139 137]] started
+[I 240215 15:07:52 main:553] Keypoints & descriptors function: Loop number [[116 117 118 ...  74  74  74]
+     [114 115 116 ...  74  74  74]
+     [115 115 116 ...  75  74  74]
+     ...
+     [ 97  99 101 ... 218 223 226]
+     [ 95  98 100 ... 213 217 221]
+     [ 95  97 100 ... 210 214 217]] started
+[I 240215 15:07:52 main:553] Keypoints & descriptors function: Loop number [[130 131 134 ...  92  96  99]
+     [132 134 136 ...  93  96 100]
+     [136 137 139 ...  94  97 100]
+     ...
+     [126 129 130 ... 127 127 127]
+     [126 128 131 ... 126 126 126]
+     [125 127 130 ... 126 126 126]] started
+[I 240215 15:07:52 main:553] Keypoints & descriptors function: Loop number [[134 137 143 ... 107 107 109]
+     [135 138 142 ... 106 107 109]
+     [137 139 141 ... 105 106 108]
+     ...
+     [131 132 132 ... 173 172 171]
+     [133 134 133 ... 173 172 171]
+     [133 134 133 ... 174 173 172]] started
+[I 240215 15:07:53 main:553] Keypoints & descriptors function: Loop number [[146 145 144 ... 181 181 180]
+     [148 147 146 ... 180 180 180]
+     [152 150 149 ... 179 179 179]
+     ...
+     [128 127 127 ...  91  91  91]
+     [132 130 128 ...  90  89  89]
+     [135 132 129 ...  89  88  88]] started
+[I 240215 15:07:53 main:553] Keypoints & descriptors function: Loop number [[181 182 182 ... 212 212 212]
+     [179 179 179 ... 212 212 212]
+     [180 179 179 ... 212 212 212]
+     ...
+     [195 194 192 ... 229 234 238]
+     [195 195 193 ... 229 234 239]
+     [195 195 193 ... 229 235 240]] started
+[I 240215 15:07:53 main:553] Keypoints & descriptors function: Loop number [[203 204 204 ... 179 179 179]
+     [204 204 205 ... 179 179 179]
+     [205 205 205 ... 179 179 179]
+     ...
+     [155 156 156 ...  92  90  89]
+     [154 155 157 ...  93  92  90]
+     [153 155 157 ...  95  93  91]] started
+[I 240215 15:07:53 main:553] Keypoints & descriptors function: Loop number [[174 175 176 ... 150 149 149]
+     [175 175 176 ... 150 150 150]
+     [176 176 176 ... 149 151 152]
+     ...
+     [111 110 107 ... 146 144 143]
+     [107 107 106 ... 145 143 142]
+     [104 104 105 ... 145 143 142]] started
+[I 240215 15:07:53 main:553] Keypoints & descriptors function: Loop number [[124 125 126 ... 155 155 155]
+     [124 125 126 ... 154 154 154]
+     [125 126 126 ... 154 154 154]
+     ...
+     [114 113 113 ... 181 181 181]
+     [115 114 114 ... 180 180 180]
+     [116 116 115 ... 179 180 180]] started
+[I 240215 15:07:53 main:553] Keypoints & descriptors function: Loop number [[149 150 152 ... 164 164 164]
+     [150 150 152 ... 164 164 164]
+     [150 151 151 ... 165 165 165]
+     ...
+     [126 125 125 ... 189 189 189]
+     [132 133 135 ... 189 189 189]
+     [140 142 146 ... 189 189 189]] started
+[I 240215 15:07:53 main:605] Finding matches by brute force
+[I 240215 15:07:53 main:713] Finding matching coordinates
+[I 240215 15:07:53 main:725] Matching coordinates function: Loop number 1 started
+[I 240215 15:07:53 main:725] Matching coordinates function: Loop number 2 started
+[I 240215 15:07:53 main:725] Matching coordinates function: Loop number 3 started
+[I 240215 15:07:53 main:725] Matching coordinates function: Loop number 4 started
+[I 240215 15:07:53 main:725] Matching coordinates function: Loop number 5 started
+[I 240215 15:07:53 main:725] Matching coordinates function: Loop number 6 started
+[I 240215 15:07:53 main:725] Matching coordinates function: Loop number 7 started
+[I 240215 15:07:53 main:725] Matching coordinates function: Loop number 8 started
+[I 240215 15:07:53 main:725] Matching coordinates function: Loop number 9 started
+[I 240215 15:07:53 main:821] Calculating mean distance between coordinates
+[I 240215 15:07:53 main:831] Mean distance function: Loop number 1 started
+[I 240215 15:07:53 main:831] Mean distance function: Loop number 2 started
+[I 240215 15:07:53 main:831] Mean distance function: Loop number 3 started
+[I 240215 15:07:53 main:831] Mean distance function: Loop number 4 started
+[I 240215 15:07:53 main:831] Mean distance function: Loop number 5 started
+[I 240215 15:07:53 main:831] Mean distance function: Loop number 6 started
+[I 240215 15:07:53 main:831] Mean distance function: Loop number 7 started
+[I 240215 15:07:53 main:831] Mean distance function: Loop number 8 started
+[I 240215 15:07:53 main:831] Mean distance function: Loop number 9 started
+[I 240215 15:07:53 main:929] Calculating speed in kilometers per second
+[I 240215 15:08:13 main:163] Capturing images for array.
+[I 240215 15:08:26 main:213] Time taken to capture and save image0.jpg: 12 seconds
+[I 240215 15:08:26 main:163] Capturing images for array.
+[I 240215 15:08:43 main:213] Time taken to capture and save image1.jpg: 16 seconds
+[I 240215 15:08:43 main:163] Capturing images for array.
+[I 240215 15:08:58 main:213] Time taken to capture and save image2.jpg: 15 seconds
+[I 240215 15:08:58 main:163] Capturing images for array.
+[I 240215 15:09:15 main:213] Time taken to capture and save image3.jpg: 17 seconds
+[I 240215 15:09:15 main:163] Capturing images for array.
+[I 240215 15:09:32 main:213] Time taken to capture and save image4.jpg: 16 seconds
+[I 240215 15:09:32 main:163] Capturing images for array.
+[I 240215 15:09:48 main:213] Time taken to capture and save image5.jpg: 15 seconds
+[I 240215 15:09:48 main:163] Capturing images for array.
+[I 240215 15:10:02 main:213] Time taken to capture and save image6.jpg: 14 seconds
+[I 240215 15:10:02 main:163] Capturing images for array.
+[I 240215 15:10:17 main:213] Time taken to capture and save image7.jpg: 14 seconds
+[I 240215 15:10:17 main:163] Capturing images for array.
+[I 240215 15:10:34 main:213] Time taken to capture and save image8.jpg: 17 seconds
+[I 240215 15:10:34 main:163] Capturing images for array.
+[I 240215 15:10:50 main:213] Time taken to capture and save image9.jpg: 16 seconds
+[I 240215 15:10:50 main:403] Getting time difference between images in array
+[I 240215 15:10:50 main:421] Time difference function: Loop number 1 started
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:421] Time difference function: Loop number 2 started
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:421] Time difference function: Loop number 3 started
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:421] Time difference function: Loop number 4 started
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:421] Time difference function: Loop number 5 started
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:421] Time difference function: Loop number 6 started
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:421] Time difference function: Loop number 7 started
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:421] Time difference function: Loop number 8 started
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:421] Time difference function: Loop number 9 started
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:337] Getting time the photos were taken
+[I 240215 15:10:50 main:503] Converting images to OpenCV objects
+[I 240215 15:10:50 main:541] Finding keypoints and descriptors for images in array
+[I 240215 15:10:50 main:553] Keypoints & descriptors function: Loop number [[161 161 162 ... 169 169 169]
+     [162 162 162 ... 168 169 169]
+     [162 163 163 ... 168 168 169]
+     ...
+     [170 170 171 ... 173 173 172]
+     [169 170 170 ... 173 172 172]
+     [168 169 169 ... 172 172 172]] started
+[I 240215 15:10:50 main:553] Keypoints & descriptors function: Loop number [[ 74  73  73 ... 135 134 133]
+     [ 73  73  73 ... 135 135 134]
+     [ 72  72  74 ... 134 135 136]
+     ...
+     [139 139 139 ... 166 167 167]
+     [139 139 139 ... 166 167 168]
+     [139 139 139 ... 166 168 169]] started
+[I 240215 15:10:50 main:553] Keypoints & descriptors function: Loop number [[127 127 128 ... 170 170 170]
+     [128 128 129 ... 170 170 170]
+     [129 129 130 ... 170 170 170]
+     ...
+     [156 157 158 ... 184 185 185]
+     [158 159 159 ... 186 186 186]
+     [161 160 160 ... 186 187 187]] started
+[I 240215 15:10:50 main:553] Keypoints & descriptors function: Loop number [[160 160 161 ... 169 169 169]
+     [161 162 162 ... 169 169 169]
+     [163 163 163 ... 169 169 169]
+     ...
+     [167 169 171 ... 170 171 171]
+     [174 174 175 ... 171 171 172]
+     [180 179 178 ... 171 171 172]] started
+[I 240215 15:10:50 main:553] Keypoints & descriptors function: Loop number [[107 104 101 ... 205 205 205]
+     [107 104 101 ... 205 205 205]
+     [106 104 101 ... 205 205 205]
+     ...
+     [184 187 189 ... 195 195 195]
+     [183 186 189 ... 195 195 195]
+     [184 186 188 ... 195 195 195]] started
+[I 240215 15:10:51 main:553] Keypoints & descriptors function: Loop number [[  0   0   0 ... 207 206 206]
+     [  0   0   0 ... 207 206 206]
+     [  0   0   0 ... 206 205 205]
+     ...
+     [206 206 206 ... 213 213 213]
+     [207 207 207 ... 213 213 213]
+     [208 208 208 ... 213 213 213]] started
+[I 240215 15:10:51 main:553] Keypoints & descriptors function: Loop number [[228 228 229 ... 163 163 162]
+     [229 229 230 ... 163 163 162]
+     [230 230 231 ... 163 162 162]
+     ...
+     [119 119 120 ... 161 161 161]
+     [119 120 121 ... 161 161 161]
+     [119 120 121 ... 161 161 161]] started
+[I 240215 15:10:51 main:553] Keypoints & descriptors function: Loop number [[ 91  93  96 ... 141 141 141]
+     [ 93  95  98 ... 141 141 141]
+     [ 99 101 103 ... 141 141 141]
+     ...
+     [120 122 125 ... 141 142 142]
+     [125 127 129 ... 141 142 142]
+     [130 132 133 ... 140 142 142]] started
+[I 240215 15:10:51 main:553] Keypoints & descriptors function: Loop number [[ 60  61  61 ... 173 173 172]
+     [ 61  62  62 ... 173 173 172]
+     [ 63  63  63 ... 173 173 172]
+     ...
+     [ 61  62  62 ... 138 138 138]
+     [ 65  64  64 ... 138 138 138]
+     [ 68  67  66 ... 138 138 138]] started
+[I 240215 15:10:51 main:553] Keypoints & descriptors function: Loop number [[ 56  57  57 ... 172 173 174]
+     [ 57  57  58 ... 172 173 173]
+     [ 58  58  58 ... 172 172 172]
+     ...
+     [212 212 212 ... 160 161 162]
+     [212 212 212 ... 161 162 163]
+     [212 212 212 ... 161 162 164]] started
+[I 240215 15:10:51 main:605] Finding matches by brute force
+[I 240215 15:10:51 main:713] Finding matching coordinates
+[I 240215 15:10:51 main:725] Matching coordinates function: Loop number 1 started
+[I 240215 15:10:51 main:725] Matching coordinates function: Loop number 2 started
+[I 240215 15:10:51 main:725] Matching coordinates function: Loop number 3 started
+[I 240215 15:10:51 main:725] Matching coordinates function: Loop number 4 started
+[I 240215 15:10:51 main:725] Matching coordinates function: Loop number 5 started
+[I 240215 15:10:51 main:725] Matching coordinates function: Loop number 6 started
+[I 240215 15:10:51 main:725] Matching coordinates function: Loop number 7 started
+[I 240215 15:10:51 main:725] Matching coordinates function: Loop number 8 started
+[I 240215 15:10:51 main:725] Matching coordinates function: Loop number 9 started
+[I 240215 15:10:51 main:821] Calculating mean distance between coordinates
+[I 240215 15:10:51 main:831] Mean distance function: Loop number 1 started
+[I 240215 15:10:51 main:831] Mean distance function: Loop number 2 started
+[I 240215 15:10:51 main:831] Mean distance function: Loop number 3 started
+[I 240215 15:10:51 main:831] Mean distance function: Loop number 4 started
+[I 240215 15:10:51 main:831] Mean distance function: Loop number 5 started
+[I 240215 15:10:51 main:831] Mean distance function: Loop number 6 started
+[I 240215 15:10:51 main:831] Mean distance function: Loop number 7 started
+[I 240215 15:10:51 main:831] Mean distance function: Loop number 8 started
+[I 240215 15:10:51 main:831] Mean distance function: Loop number 9 started
+[I 240215 15:10:51 main:929] Calculating speed in kilometers per second
+[I 240215 15:10:51 main:1199] Calculating final mean speed
+[I 240322 22:19:23 main:163] Capturing images for array.
+[I 240322 22:19:41 main:213] Time taken to capture and save image0.jpg: 18 seconds
+[I 240322 22:19:41 main:163] Capturing images for array.
+[I 240322 22:19:57 main:213] Time taken to capture and save image1.jpg: 15 seconds
+[I 240322 22:19:57 main:163] Capturing images for array.
+[I 240322 22:20:14 main:213] Time taken to capture and save image2.jpg: 17 seconds
+[I 240322 22:20:14 main:163] Capturing images for array.
+[I 240322 22:20:30 main:213] Time taken to capture and save image3.jpg: 15 seconds
+[I 240322 22:20:30 main:163] Capturing images for array.
+[I 240322 22:20:47 main:213] Time taken to capture and save image4.jpg: 17 seconds
+[I 240322 22:20:47 main:163] Capturing images for array.
+[I 240322 22:21:03 main:213] Time taken to capture and save image5.jpg: 16 seconds
+[I 240322 22:21:03 main:163] Capturing images for array.
+[I 240322 22:21:18 main:213] Time taken to capture and save image6.jpg: 15 seconds
+[I 240322 22:21:18 main:163] Capturing images for array.
+[I 240322 22:21:36 main:213] Time taken to capture and save image7.jpg: 17 seconds
+[I 240322 22:21:36 main:163] Capturing images for array.
+[I 240322 22:21:52 main:213] Time taken to capture and save image8.jpg: 15 seconds
+[I 240322 22:21:52 main:163] Capturing images for array.
+[I 240322 22:22:08 main:213] Time taken to capture and save image9.jpg: 15 seconds
+[I 240322 22:22:08 main:403] Getting time difference between images in array
+[I 240322 22:22:08 main:421] Time difference function: Loop number 1 started
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:421] Time difference function: Loop number 2 started
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:421] Time difference function: Loop number 3 started
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:421] Time difference function: Loop number 4 started
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:421] Time difference function: Loop number 5 started
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:421] Time difference function: Loop number 6 started
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:421] Time difference function: Loop number 7 started
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:421] Time difference function: Loop number 8 started
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:421] Time difference function: Loop number 9 started
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:337] Getting time the photos were taken
+[I 240322 22:22:08 main:503] Converting images to OpenCV objects
+[I 240322 22:22:08 main:541] Finding keypoints and descriptors for images in array
+[I 240322 22:22:08 main:553] Keypoints & descriptors function: Loop number [[222 223 225 ... 144 145 148]
+     [222 223 225 ... 141 141 143]
+     [221 223 224 ... 137 135 135]
+     ...
+     [213 213 213 ... 194 191 190]
+     [214 213 213 ... 195 193 191]
+     [214 213 213 ... 196 195 193]] started
+[I 240322 22:22:09 main:553] Keypoints & descriptors function: Loop number [[228 228 228 ... 100 102 106]
+     [228 228 228 ...  99 102 106]
+     [228 228 228 ...  99 102 106]
+     ...
+     [210 211 211 ... 233 233 233]
+     [209 209 210 ... 233 233 233]
+     [207 208 208 ... 233 233 233]] started
+[I 240322 22:22:09 main:553] Keypoints & descriptors function: Loop number [[241 241 241 ... 136 134 133]
+     [241 241 241 ... 137 135 133]
+     [241 241 241 ... 137 135 133]
+     ...
+     [227 226 226 ... 240 240 240]
+     [227 227 226 ... 240 240 240]
+     [227 227 227 ... 240 240 240]] started
+[I 240322 22:22:09 main:553] Keypoints & descriptors function: Loop number [[189 190 192 ... 205 203 202]
+     [190 192 193 ... 207 206 204]
+     [192 193 195 ... 210 209 207]
+     ...
+     [229 229 229 ... 234 232 232]
+     [227 227 228 ... 235 234 233]
+     [226 226 226 ... 236 234 234]] started
+[I 240322 22:22:09 main:553] Keypoints & descriptors function: Loop number [[159 157 153 ... 167 164 162]
+     [159 158 155 ... 168 164 162]
+     [159 159 158 ... 171 165 162]
+     ...
+     [232 232 232 ... 188 188 187]
+     [231 231 231 ... 196 197 199]
+     [230 230 230 ... 201 204 206]] started
+[I 240322 22:22:09 main:553] Keypoints & descriptors function: Loop number [[210 209 206 ... 225 226 225]
+     [210 209 206 ... 226 227 227]
+     [210 209 206 ... 227 229 230]
+     ...
+     [230 230 230 ... 114 114 114]
+     [230 230 230 ... 114 116 118]
+     [230 230 230 ... 114 119 123]] started
+[I 240322 22:22:09 main:553] Keypoints & descriptors function: Loop number [[ 96  98 100 ... 226 225 224]
+     [ 98  99 100 ... 225 225 224]
+     [101 101 101 ... 224 224 224]
+     ...
+     [239 239 239 ... 227 232 236]
+     [239 239 239 ... 224 229 233]
+     [239 239 239 ... 222 226 230]] started
+[I 240322 22:22:09 main:553] Keypoints & descriptors function: Loop number [[ 55  55  56 ... 110 110 110]
+     [ 54  54  54 ... 110 110 111]
+     [ 54  54  53 ... 110 111 111]
+     ...
+     [198 198 199 ...  64  64  64]
+     [199 199 200 ...  66  64  63]
+     [199 200 200 ...  68  65  63]] started
+[I 240322 22:22:09 main:553] Keypoints & descriptors function: Loop number [[ 66  65  64 ... 158 150 144]
+     [ 65  65  64 ... 158 151 145]
+     [ 65  64  64 ... 157 151 146]
+     ...
+     [174 174 172 ... 113 115 116]
+     [175 174 172 ... 113 115 116]
+     [175 174 172 ... 114 116 116]] started
+[I 240322 22:22:09 main:553] Keypoints & descriptors function: Loop number [[ 72  71  70 ... 197 204 205]
+     [ 69  68  68 ... 195 201 202]
+     [ 63  63  63 ... 200 206 207]
+     ...
+     [235 236 237 ... 115 117 120]
+     [231 232 233 ... 117 120 122]
+     [225 226 227 ... 118 121 124]] started
+[I 240322 22:22:10 main:605] Finding matches by brute force
+[I 240322 22:22:10 main:713] Finding matching coordinates
+[I 240322 22:22:10 main:725] Matching coordinates function: Loop number 1 started
+[I 240322 22:22:10 main:725] Matching coordinates function: Loop number 2 started
+[I 240322 22:22:10 main:725] Matching coordinates function: Loop number 3 started
+[I 240322 22:22:10 main:725] Matching coordinates function: Loop number 4 started
+[I 240322 22:22:10 main:725] Matching coordinates function: Loop number 5 started
+[I 240322 22:22:10 main:725] Matching coordinates function: Loop number 6 started
+[I 240322 22:22:10 main:725] Matching coordinates function: Loop number 7 started
+[I 240322 22:22:10 main:725] Matching coordinates function: Loop number 8 started
+[I 240322 22:22:10 main:725] Matching coordinates function: Loop number 9 started
+[I 240322 22:22:10 main:821] Calculating mean distance between coordinates
+[I 240322 22:22:10 main:831] Mean distance function: Loop number 1 started
+[I 240322 22:22:10 main:831] Mean distance function: Loop number 2 started
+[I 240322 22:22:10 main:831] Mean distance function: Loop number 3 started
+[I 240322 22:22:10 main:831] Mean distance function: Loop number 4 started
+[I 240322 22:22:10 main:831] Mean distance function: Loop number 5 started
+[I 240322 22:22:10 main:831] Mean distance function: Loop number 6 started
+[I 240322 22:22:10 main:831] Mean distance function: Loop number 7 started
+[I 240322 22:22:10 main:831] Mean distance function: Loop number 8 started
+[I 240322 22:22:10 main:831] Mean distance function: Loop number 9 started
+[I 240322 22:22:10 main:929] Calculating speed in kilometers per second
+[I 240322 22:22:30 main:163] Capturing images for array.
+[I 240322 22:22:41 main:213] Time taken to capture and save image0.jpg: 11 seconds
+[I 240322 22:22:41 main:163] Capturing images for array.
+[I 240322 22:22:57 main:213] Time taken to capture and save image1.jpg: 15 seconds
+[I 240322 22:22:57 main:163] Capturing images for array.
+[I 240322 22:23:13 main:213] Time taken to capture and save image2.jpg: 15 seconds
+[I 240322 22:23:13 main:163] Capturing images for array.
+[I 240322 22:23:27 main:213] Time taken to capture and save image3.jpg: 14 seconds
+[I 240322 22:23:27 main:163] Capturing images for array.
+[I 240322 22:23:42 main:213] Time taken to capture and save image4.jpg: 15 seconds
+[I 240322 22:23:42 main:163] Capturing images for array.
+[I 240322 22:23:58 main:213] Time taken to capture and save image5.jpg: 15 seconds
+[I 240322 22:23:58 main:163] Capturing images for array.
+[I 240322 22:24:15 main:213] Time taken to capture and save image6.jpg: 16 seconds
+[I 240322 22:24:15 main:163] Capturing images for array.
+[I 240322 22:24:31 main:213] Time taken to capture and save image7.jpg: 15 seconds
+[I 240322 22:24:31 main:163] Capturing images for array.
+[I 240322 22:24:46 main:213] Time taken to capture and save image8.jpg: 14 seconds
+[I 240322 22:24:46 main:163] Capturing images for array.
+[I 240322 22:25:03 main:213] Time taken to capture and save image9.jpg: 17 seconds
+[I 240322 22:25:03 main:403] Getting time difference between images in array
+[I 240322 22:25:03 main:421] Time difference function: Loop number 1 started
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:421] Time difference function: Loop number 2 started
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:421] Time difference function: Loop number 3 started
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:421] Time difference function: Loop number 4 started
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:421] Time difference function: Loop number 5 started
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:421] Time difference function: Loop number 6 started
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:421] Time difference function: Loop number 7 started
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:421] Time difference function: Loop number 8 started
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:421] Time difference function: Loop number 9 started
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:337] Getting time the photos were taken
+[I 240322 22:25:03 main:503] Converting images to OpenCV objects
+[I 240322 22:25:03 main:541] Finding keypoints and descriptors for images in array
+[I 240322 22:25:03 main:553] Keypoints & descriptors function: Loop number [[ 94  93  93 ... 134 134 134]
+     [ 94  94  94 ... 133 134 134]
+     [ 95  95  97 ... 132 134 135]
+     ...
+     [ 86  88  89 ... 141 139 138]
+     [ 85  87  90 ... 141 139 137]
+     [ 84  87  90 ... 141 139 137]] started
+[I 240322 22:25:04 main:553] Keypoints & descriptors function: Loop number [[116 117 118 ...  74  74  74]
+     [114 115 116 ...  74  74  74]
+     [115 115 116 ...  75  74  74]
+     ...
+     [ 97  99 101 ... 218 223 226]
+     [ 95  98 100 ... 213 217 221]
+     [ 95  97 100 ... 210 214 217]] started
+[I 240322 22:25:04 main:553] Keypoints & descriptors function: Loop number [[130 131 134 ...  92  96  99]
+     [132 134 136 ...  93  96 100]
+     [136 137 139 ...  94  97 100]
+     ...
+     [126 129 130 ... 127 127 127]
+     [126 128 131 ... 126 126 126]
+     [125 127 130 ... 126 126 126]] started
+[I 240322 22:25:04 main:553] Keypoints & descriptors function: Loop number [[134 137 143 ... 107 107 109]
+     [135 138 142 ... 106 107 109]
+     [137 139 141 ... 105 106 108]
+     ...
+     [131 132 132 ... 173 172 171]
+     [133 134 133 ... 173 172 171]
+     [133 134 133 ... 174 173 172]] started
+[I 240322 22:25:04 main:553] Keypoints & descriptors function: Loop number [[146 145 144 ... 181 181 180]
+     [148 147 146 ... 180 180 180]
+     [152 150 149 ... 179 179 179]
+     ...
+     [128 127 127 ...  91  91  91]
+     [132 130 128 ...  90  89  89]
+     [135 132 129 ...  89  88  88]] started
+[I 240322 22:25:04 main:553] Keypoints & descriptors function: Loop number [[181 182 182 ... 212 212 212]
+     [179 179 179 ... 212 212 212]
+     [180 179 179 ... 212 212 212]
+     ...
+     [195 194 192 ... 229 234 238]
+     [195 195 193 ... 229 234 239]
+     [195 195 193 ... 229 235 240]] started
+[I 240322 22:25:04 main:553] Keypoints & descriptors function: Loop number [[203 204 204 ... 179 179 179]
+     [204 204 205 ... 179 179 179]
+     [205 205 205 ... 179 179 179]
+     ...
+     [155 156 156 ...  92  90  89]
+     [154 155 157 ...  93  92  90]
+     [153 155 157 ...  95  93  91]] started
+[I 240322 22:25:04 main:553] Keypoints & descriptors function: Loop number [[174 175 176 ... 150 149 149]
+     [175 175 176 ... 150 150 150]
+     [176 176 176 ... 149 151 152]
+     ...
+     [111 110 107 ... 146 144 143]
+     [107 107 106 ... 145 143 142]
+     [104 104 105 ... 145 143 142]] started
+[I 240322 22:25:04 main:553] Keypoints & descriptors function: Loop number [[124 125 126 ... 155 155 155]
+     [124 125 126 ... 154 154 154]
+     [125 126 126 ... 154 154 154]
+     ...
+     [114 113 113 ... 181 181 181]
+     [115 114 114 ... 180 180 180]
+     [116 116 115 ... 179 180 180]] started
+[I 240322 22:25:04 main:553] Keypoints & descriptors function: Loop number [[149 150 152 ... 164 164 164]
+     [150 150 152 ... 164 164 164]
+     [150 151 151 ... 165 165 165]
+     ...
+     [126 125 125 ... 189 189 189]
+     [132 133 135 ... 189 189 189]
+     [140 142 146 ... 189 189 189]] started
+[I 240322 22:25:04 main:605] Finding matches by brute force
+[I 240322 22:25:04 main:713] Finding matching coordinates
+[I 240322 22:25:04 main:725] Matching coordinates function: Loop number 1 started
+[I 240322 22:25:04 main:725] Matching coordinates function: Loop number 2 started
+[I 240322 22:25:04 main:725] Matching coordinates function: Loop number 3 started
+[I 240322 22:25:04 main:725] Matching coordinates function: Loop number 4 started
+[I 240322 22:25:04 main:725] Matching coordinates function: Loop number 5 started
+[I 240322 22:25:04 main:725] Matching coordinates function: Loop number 6 started
+[I 240322 22:25:04 main:725] Matching coordinates function: Loop number 7 started
+[I 240322 22:25:04 main:725] Matching coordinates function: Loop number 8 started
+[I 240322 22:25:04 main:725] Matching coordinates function: Loop number 9 started
+[I 240322 22:25:04 main:821] Calculating mean distance between coordinates
+[I 240322 22:25:04 main:831] Mean distance function: Loop number 1 started
+[I 240322 22:25:04 main:831] Mean distance function: Loop number 2 started
+[I 240322 22:25:04 main:831] Mean distance function: Loop number 3 started
+[I 240322 22:25:04 main:831] Mean distance function: Loop number 4 started
+[I 240322 22:25:04 main:831] Mean distance function: Loop number 5 started
+[I 240322 22:25:04 main:831] Mean distance function: Loop number 6 started
+[I 240322 22:25:04 main:831] Mean distance function: Loop number 7 started
+[I 240322 22:25:04 main:831] Mean distance function: Loop number 8 started
+[I 240322 22:25:04 main:831] Mean distance function: Loop number 9 started
+[I 240322 22:25:04 main:929] Calculating speed in kilometers per second
+[I 240322 22:25:24 main:163] Capturing images for array.
+[I 240322 22:25:37 main:213] Time taken to capture and save image0.jpg: 12 seconds
+[I 240322 22:25:37 main:163] Capturing images for array.
+[I 240322 22:25:54 main:213] Time taken to capture and save image1.jpg: 16 seconds
+[I 240322 22:25:54 main:163] Capturing images for array.
+[I 240322 22:26:09 main:213] Time taken to capture and save image2.jpg: 14 seconds
+[I 240322 22:26:09 main:163] Capturing images for array.
+[I 240322 22:26:26 main:213] Time taken to capture and save image3.jpg: 16 seconds
+[I 240322 22:26:26 main:163] Capturing images for array.
+[I 240322 22:26:43 main:213] Time taken to capture and save image4.jpg: 17 seconds
+[I 240322 22:26:43 main:163] Capturing images for array.
+[I 240322 22:26:59 main:213] Time taken to capture and save image5.jpg: 15 seconds
+[I 240322 22:26:59 main:163] Capturing images for array.
+[I 240322 22:27:13 main:213] Time taken to capture and save image6.jpg: 14 seconds
+[I 240322 22:27:13 main:163] Capturing images for array.
+[I 240322 22:27:28 main:213] Time taken to capture and save image7.jpg: 15 seconds
+[I 240322 22:27:28 main:163] Capturing images for array.
+[I 240322 22:27:45 main:213] Time taken to capture and save image8.jpg: 16 seconds
+[I 240322 22:27:45 main:163] Capturing images for array.
+[I 240322 22:28:01 main:213] Time taken to capture and save image9.jpg: 16 seconds
+[I 240322 22:28:01 main:403] Getting time difference between images in array
+[I 240322 22:28:01 main:421] Time difference function: Loop number 1 started
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:421] Time difference function: Loop number 2 started
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:421] Time difference function: Loop number 3 started
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:421] Time difference function: Loop number 4 started
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:421] Time difference function: Loop number 5 started
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:421] Time difference function: Loop number 6 started
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:421] Time difference function: Loop number 7 started
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:421] Time difference function: Loop number 8 started
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:421] Time difference function: Loop number 9 started
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:337] Getting time the photos were taken
+[I 240322 22:28:01 main:503] Converting images to OpenCV objects
+[I 240322 22:28:01 main:541] Finding keypoints and descriptors for images in array
+[I 240322 22:28:01 main:553] Keypoints & descriptors function: Loop number [[161 161 162 ... 169 169 169]
+     [162 162 162 ... 168 169 169]
+     [162 163 163 ... 168 168 169]
+     ...
+     [170 170 171 ... 173 173 172]
+     [169 170 170 ... 173 172 172]
+     [168 169 169 ... 172 172 172]] started
+[I 240322 22:28:01 main:553] Keypoints & descriptors function: Loop number [[ 74  73  73 ... 135 134 133]
+     [ 73  73  73 ... 135 135 134]
+     [ 72  72  74 ... 134 135 136]
+     ...
+     [139 139 139 ... 166 167 167]
+     [139 139 139 ... 166 167 168]
+     [139 139 139 ... 166 168 169]] started
+[I 240322 22:28:02 main:553] Keypoints & descriptors function: Loop number [[127 127 128 ... 170 170 170]
+     [128 128 129 ... 170 170 170]
+     [129 129 130 ... 170 170 170]
+     ...
+     [156 157 158 ... 184 185 185]
+     [158 159 159 ... 186 186 186]
+     [161 160 160 ... 186 187 187]] started
+[I 240322 22:28:02 main:553] Keypoints & descriptors function: Loop number [[160 160 161 ... 169 169 169]
+     [161 162 162 ... 169 169 169]
+     [163 163 163 ... 169 169 169]
+     ...
+     [167 169 171 ... 170 171 171]
+     [174 174 175 ... 171 171 172]
+     [180 179 178 ... 171 171 172]] started
+[I 240322 22:28:02 main:553] Keypoints & descriptors function: Loop number [[107 104 101 ... 205 205 205]
+     [107 104 101 ... 205 205 205]
+     [106 104 101 ... 205 205 205]
+     ...
+     [184 187 189 ... 195 195 195]
+     [183 186 189 ... 195 195 195]
+     [184 186 188 ... 195 195 195]] started
+[I 240322 22:28:02 main:553] Keypoints & descriptors function: Loop number [[  0   0   0 ... 207 206 206]
+     [  0   0   0 ... 207 206 206]
+     [  0   0   0 ... 206 205 205]
+     ...
+     [206 206 206 ... 213 213 213]
+     [207 207 207 ... 213 213 213]
+     [208 208 208 ... 213 213 213]] started
+[I 240322 22:28:02 main:553] Keypoints & descriptors function: Loop number [[228 228 229 ... 163 163 162]
+     [229 229 230 ... 163 163 162]
+     [230 230 231 ... 163 162 162]
+     ...
+     [119 119 120 ... 161 161 161]
+     [119 120 121 ... 161 161 161]
+     [119 120 121 ... 161 161 161]] started
+[I 240322 22:28:02 main:553] Keypoints & descriptors function: Loop number [[ 91  93  96 ... 141 141 141]
+     [ 93  95  98 ... 141 141 141]
+     [ 99 101 103 ... 141 141 141]
+     ...
+     [120 122 125 ... 141 142 142]
+     [125 127 129 ... 141 142 142]
+     [130 132 133 ... 140 142 142]] started
+[I 240322 22:28:02 main:553] Keypoints & descriptors function: Loop number [[ 60  61  61 ... 173 173 172]
+     [ 61  62  62 ... 173 173 172]
+     [ 63  63  63 ... 173 173 172]
+     ...
+     [ 61  62  62 ... 138 138 138]
+     [ 65  64  64 ... 138 138 138]
+     [ 68  67  66 ... 138 138 138]] started
+[I 240322 22:28:02 main:553] Keypoints & descriptors function: Loop number [[ 56  57  57 ... 172 173 174]
+     [ 57  57  58 ... 172 173 173]
+     [ 58  58  58 ... 172 172 172]
+     ...
+     [212 212 212 ... 160 161 162]
+     [212 212 212 ... 161 162 163]
+     [212 212 212 ... 161 162 164]] started
+[I 240322 22:28:02 main:605] Finding matches by brute force
+[I 240322 22:28:02 main:713] Finding matching coordinates
+[I 240322 22:28:02 main:725] Matching coordinates function: Loop number 1 started
+[I 240322 22:28:02 main:725] Matching coordinates function: Loop number 2 started
+[I 240322 22:28:02 main:725] Matching coordinates function: Loop number 3 started
+[I 240322 22:28:02 main:725] Matching coordinates function: Loop number 4 started
+[I 240322 22:28:02 main:725] Matching coordinates function: Loop number 5 started
+[I 240322 22:28:02 main:725] Matching coordinates function: Loop number 6 started
+[I 240322 22:28:02 main:725] Matching coordinates function: Loop number 7 started
+[I 240322 22:28:02 main:725] Matching coordinates function: Loop number 8 started
+[I 240322 22:28:02 main:725] Matching coordinates function: Loop number 9 started
+[I 240322 22:28:02 main:821] Calculating mean distance between coordinates
+[I 240322 22:28:02 main:831] Mean distance function: Loop number 1 started
+[I 240322 22:28:02 main:831] Mean distance function: Loop number 2 started
+[I 240322 22:28:02 main:831] Mean distance function: Loop number 3 started
+[I 240322 22:28:02 main:831] Mean distance function: Loop number 4 started
+[I 240322 22:28:02 main:831] Mean distance function: Loop number 5 started
+[I 240322 22:28:02 main:831] Mean distance function: Loop number 6 started
+[I 240322 22:28:02 main:831] Mean distance function: Loop number 7 started
+[I 240322 22:28:02 main:831] Mean distance function: Loop number 8 started
+[I 240322 22:28:02 main:831] Mean distance function: Loop number 9 started
+[I 240322 22:28:02 main:929] Calculating speed in kilometers per second
+[I 240322 22:28:02 main:1199] Calculating final mean speed
